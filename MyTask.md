@@ -15,3 +15,4 @@ app.js文件有些东西是手写，一开是本想着不借助IDE，然后就�
 <h1>问题五：了解model和routes执行顺序（构造函数）</h1>
 <h1>问题六：Model.update(conditions, update, [options], [callback])</h1>
 <h1>问题七：服务器端脚本与客户端脚本</h1>
+<h1>问题八：确定取消按钮，取消时的事件处理</h1>
