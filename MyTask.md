@@ -9,7 +9,9 @@
 app.js文件有些东西是手写，一开是本想着不借助IDE，然后就需要很细致的代码习惯，很显然我还没够火候<br />
 <a href='http://expressjs.jser.us/api.html#req.cookies' target='_blank'>关于cookieParser的说明:Cookie解析中间件</a>
 <h1>问题二：edit</h1>
-<p>oerInfo返回的信息always==1</p>
+<p>perInfo返回的信息always==1</p>
+<p><a href='http://mongoosejs.com/docs/api.html#model_Model.update'>mongoose的update参数</a></p>
+<p></p>
 <h1>问题三：异步</h1>
 <h1>问题四：书本属性和书本内容的同时存储</h1>
 <h1>问题五：了解model和routes执行顺序（构造函数）</h1>
