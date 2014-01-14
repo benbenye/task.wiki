@@ -13,3 +13,4 @@ app.js文件有些东西是手写，一开是本想着不借助IDE，然后就�
 <h1>问题三：异步</h1>
 <h1>问题四：书本属性和书本内容的同时存储</h1>
 <h1>问题五：了解model和routes执行顺序（构造函数）</h1>
+<h1>问题六：Model.update(conditions, update, [options], [callback])</h1>
