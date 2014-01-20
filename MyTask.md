@@ -19,3 +19,5 @@ app.js文件有些东西是手写，一开是本想着不借助IDE，然后就�
 <h1>问题七：服务器端脚本与客户端脚本</h1>
 <h1>问题八：确定取消按钮，取消时的事件处理</h1>
 <h1>问题九：路由匹配顺序</h1>
+<h1>问题十：form publisher and bookName to ID for updating</h1>
+<p>in the update function,when I post the new book's contents,it awlays redirected to the /book/my/userName/undefined.And sometimes it would prompt </p>
