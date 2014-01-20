@@ -1,10 +1,4 @@
-我的学习任务<br />
-1.nide的了解<br />
-2.bby的策划<br />
-3.给自己找一套合适的开发环境<br />
-4.mongodb数据库设计<br />
-5.首先实现用户登录注册<br />
- 登录注册已经实现，但是是基于原生的mongodb写的数据操作，打算改为mongoose方便以后。<br />
+My Graduation Design -- BBY<br />
 <h1>Question 1：app.use(express.cookieParser());</h1>
 app.js文件有些东西是手写，一开是本想着不借助IDE，然后就需要很细致的代码习惯，很显然我还没够火候<br />
 <a href='http://expressjs.jser.us/api.html#req.cookies' target='_blank'>关于cookieParser的说明:Cookie解析中间件</a>
