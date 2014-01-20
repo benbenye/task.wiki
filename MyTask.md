@@ -14,4 +14,4 @@ app.js文件有些东西是手写，一开是本想着不借助IDE，然后就�
 <h3>Q 8：确定取消按钮，取消时的事件处理</h3>
 <h3>Q 9：路由匹配顺序</h3>
 <h3>Q 10：form publisher and bookName to ID for updating</h3>
-<p>in the update function,when I post the new book's contents,it awlays redirected to the /book/my/userName/undefined.And sometimes it would prompt </p>
+<p>in the update function,when I post the new book's contents,it awlays redirected to the /book/my/userName/undefined.And sometimes it would prompt 'argument passed in must be a single String of 12 bytes or a string of 24 Hex characters'</p>
