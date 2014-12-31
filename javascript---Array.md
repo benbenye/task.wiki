@@ -9,8 +9,8 @@ filter为所有数组的元素调用callback，并且利用所有满足callback�
 
 下例使用 filter 创建了一个新数组，该数组的元素由原数组中值大于 10 的元素组成。
 
-`function isBigEnough(element) {`<br>
-    `return element >= 10;`<br>
-`}`<br>
-`var filtered = [12, 5, 8, 130, 44].filter(isBigEnough);`<br>
-`// filtered is [12, 130, 44]`<br>
+`function isBigEnough(element) {<br>
+    return element >= 10;<br>
+}<br>
+var filtered = [12, 5, 8, 130, 44].filter(isBigEnough);<br>
+// filtered is [12, 130, 44]`<br>
