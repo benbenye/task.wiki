@@ -9,11 +9,11 @@ filter为所有数组的元素调用callback，并且利用所有满足callback�
 
 下例使用 filter 创建了一个新数组，该数组的元素由原数组中值大于 10 的元素组成。
 
-`function isBigEnough(element) {   
-    return element >= 10;  
-}<br>
-var filtered = [12, 5, 8, 130, 44].filter(isBigEnough);  
-// filtered is [12, 130, 44]`  
+`function isBigEnough(element) { `    
+    `return element >= 10;`  
+`}`  
+`var filtered = [12, 5, 8, 130, 44].filter(isBigEnough);`  
+`// filtered is [12, 130, 44]`  
 # Array.prototype.reduce()
 利用回调函数，从左到右按顺序累加，最后返回一个对象。  
 `Array.reduce(callback[,initialValue])`  
