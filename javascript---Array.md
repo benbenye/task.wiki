@@ -8,13 +8,13 @@ filter为所有数组的元素调用callback，并且利用所有满足callback�
 ### 例子：筛选排除掉所有的小值
 
 下例使用 filter 创建了一个新数组，该数组的元素由原数组中值大于 10 的元素组成。
-
+```javascript
      function isBigEnough(element) {     
         return element >= 10;  
      }  
      var filtered = [12, 5, 8, 130, 44].filter(isBigEnough);  
      // filtered is [12, 130, 44]  
-  
+```
 # Array.prototype.reduce()
 利用回调函数，从左到右按顺序累加，最后返回一个对象。  
 `Array.reduce(callback[,initialValue])`  
@@ -24,12 +24,16 @@ reduce 为数组中的每一个元素依次执行回调函数，不包括数组�
 回调函数第一次执行时，previousValue 和 currentValue 可以是一个值，如果 initialValue 在调用 reduce 时被提供，那么第一个 previousValue 等于 initialValue ，并且currentValue 等于数组中的第一个值；如果initialValue 未被提供，那么previousValue 等于数组中的第一个值，currentValue等于数组中的第二个值。  
 ## 示例
 ### 例子1： 将数组所有项相加
+```javascript
     [1,2,3,4].reduce(function(a,b){  
       return a+b; 
     },0); 
     // ==> 10  
+```
 ### 例子2： 数组扁平化
+```javascript
     [[1,2],[3,4],[5,6]].reduce(function(a,b){  
       return a.concat(b);
     });  
     // ==> [1,2,3,4,5,6]
+```
